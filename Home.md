@@ -1,58 +1,95 @@
-# Haapsalu Kutsehariduskeskus Wiki 👋
+# HKHK IT Department - Helpdesk & Knowledge Base 🖥️
 
-<img src="https://raw.githubusercontent.com/Haapsalu-Kutsehariduskeskus/home/main/chameleon2025.webp" width="150" align="right" alt="HKHK Logo">
+<div align="right">
 
-Welcome to the official wiki for Haapsalu Kutsehariduskeskus (HKHK). Here you'll find comprehensive information about our school, resources, and services.
+![System Status](https://img.shields.io/badge/Systems-Operational-success)
+![Last Updated](https://img.shields.io/badge/Updated-Today-blue)
 
-## About HKHK 🏫
+</div>
 
-- **[About Us](about-us)** - Our history and mission
-- **[Study Programs](study-programs)** - Available courses and curricula
-- **[School Calendar](school-calendar)** - Academic year schedule
-- **[Campus Map](campus-map)** - Building and room locations
+## 🚨 Quick Actions
+| Emergency | Tools | Support |
+|-----------|-------|----------|
+| [Report Incident](incident-report) | [Book Equipment](equipment-booking) | [Open Ticket](helpdesk-ticket) |
+| [System Status](system-status) | [Lab Access](virtual-lab) | [Live Chat](support-chat) |
 
-## Student Resources 👩‍🎓
+## 📢 Important Announcements
+- 🆕 **New Lab Equipment Available**: Rain jagab asju:)
+- 🔧 **Scheduled Maintenance**: Server room maintenance on Friday, 20:00-22:00
+- 📅 **Upcoming Workshop**: "Docker & Kubernetes" - Register [here](workshop-registration)
 
-- **[New Student Guide](new-student-guide)** - Getting started at HKHK
-- **[Student Life](student-life)** - Activities and organizations
-- **[Library](library)** - Resources and services
-- **[Internships](internships)** - Work practice information
+## 🎯 Quick Start Guides
+- **[New Student IT Setup](new-student-setup)** - Essential first steps
+- **[Development Environment](dev-environment)** - Set up your workspace
+- **[Lab Rules & Safety](lab-safety)** - Must-read before lab work
 
-## Teacher Resources 👩‍🏫
+## 💻 Core Resources
 
-- **[Teaching Guidelines](teaching-guidelines)**
-- **[Curriculum Resources](curriculum-resources)**
-- **[Professional Development](professional-development)**
+### Development
+- [Git & Version Control](git-guide)
+- [Coding Standards](coding-standards)
+- [Project Templates](project-templates)
+- [CI/CD Pipeline](cicd-guide)
 
-## IT Services & Support 💻
+### Infrastructure
+- [Network Documentation](network-docs)
+- [Server Access](server-access)
+- [Security Protocols](security-guide)
+- [Backup Procedures](backup-guide)
 
-- **[Getting Started with IT](it-getting-started)**
-- **[Account Setup](account-setup)**
-- **[Email and Communication](email-setup)**
-- **[Wi-Fi and Internet](wifi-setup)**
-- **[Printing Services](printing)**
-- **[IT Security](it-security)**
-- **[Help and Support](it-support)**
+### Labs & Equipment
+- [Hardware Lab](hardware-lab)
+- [Virtual Machines](vm-guide)
+- [Testing Tools](testing-tools)
+- [Equipment Booking](equipment-booking)
 
-## Systems and Applications 📱
+## 📚 Knowledge Base
 
-- **[Tahvel](tahvel-guide)** - Study Information System
-- **[Moodle](moodle-guide)** - E-learning Platform
-- **[Office 365](office365-guide)** - Email and collaboration tools
+### Popular Articles
+1. [Setting Up Local Development Environment](local-dev-setup)
+2. [Troubleshooting Network Issues](network-troubleshooting)
+3. [Database Backup and Recovery](database-backup)
+4. [Security Best Practices](security-best-practices)
 
-## Quick Links 🔍
+### Latest Guides
+- [SSL Certificate Management](ssl-guide)
+- [Load Balancer Configuration](loadbalancer-config)
 
-- [HKHK Website](https://www.hkhk.edu.ee/)
-- [Tahvel](https://tahvel.edu.ee/)
-- [Moodle](https://moodle.hkhk.edu.ee/)
-- [Student Email](https://gmail.com)
+## 🛠️ Tools & Services
+- **[Virtual Lab Portal](vlab-portal)** - Access virtual machines
+- **[GitLab](gitlab)** - Code repositories
+- **[Jira](jira)** - Project tracking
+- **[Monitoring Dashboard](monitoring)** - System status
+- **[Documentation](docs)** - Technical documentation
 
-## Contact Information ✉️
+## 👥 Community
+- **[Discussion Forum](forum)** - Technical discussions
+- **[Project Showcase](projects)** - Student projects
+- **[Study Groups](study-groups)** - Find study partners
+- **[Events Calendar](events)** - Workshops & meetups
 
-- **General Inquiries:** info@hkhk.edu.ee
-- **IT Support:** helpdesk@hkhk.edu.ee
-- **Student Services:** [contact info]
-- **Emergency:** [emergency contacts]
+## 🎓 Learning Path
+- **[Certification Tracks](cert-tracks)** - Professional certifications
+- **[Workshop Schedule](workshops)** - Upcoming training
+- **[Resource Library](resources)** - Learning materials
+- **[Practice Labs](practice-labs)** - Hands-on exercises
+
+## 🆘 Support
+- **Helpdesk Hours:** Mon-Fri 8:00-18:00
+- **Emergency Support:** 24/7 for critical issues
+- **Location:** Dungeon
+- **Email:** helpdesk@hkhk.edu.ee
+- **Phone:** +372 XXX XXXX
+
+### Common Support Links
+- [Password Reset](password-reset)
+- [Access Request](access-request)
+- [Report Issue](report-issue)
+- [FAQ](faq)
 
 ---
-*This wiki is maintained by HKHK staff. For content updates or suggestions, please contact the relevant department.*
+
+*Last updated: [Date]*
+*Updated by: IT Documentation Team*
+
+[Edit this page](edit) | [Page History](history) | [Documentation Guidelines](guidelines)
