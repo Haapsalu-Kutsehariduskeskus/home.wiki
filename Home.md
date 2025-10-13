@@ -1,95 +1,95 @@
-# HKHK IT Department - Helpdesk & Knowledge Base 🖥️
+# HKHK IT-osakond - Kasutajatugi & Teadmusbaas 🖥️
 
 <div align="right">
 
-![System Status](https://img.shields.io/badge/Systems-Operational-success)
-![Last Updated](https://img.shields.io/badge/Updated-Today-blue)
+![Süsteemi staatus](https://img.shields.io/badge/Systems-Operational-success)
+![Viimati uuendatud](https://img.shields.io/badge/Updated-Today-blue)
 
 </div>
 
-## 🚨 Quick Actions
-| Emergency | Tools | Support |
+## 🚨 Kiirlingid
+| Hädaolukorral | Tööriistad | Klienditugi |
 |-----------|-------|----------|
-| [Report Incident](incident-report) | [Book Equipment](equipment-booking) | [Open Ticket](helpdesk-ticket) |
-| [System Status](system-status) | [Lab Access](virtual-lab) | [Live Chat](support-chat) |
+| [Teata juhtumist](incident-report) | [Broneeri varustust](equipment-booking) | [Ava päring](helpdesk-ticket) |
+| [Süsteemi staatus](system-status) | [Labori ligipääs](virtual-lab) | [Realajas vestlus](support-chat) |
 
-## 📢 Important Announcements
-- 🆕 **New Lab Equipment Available**: Rain jagab asju:)
-- 🔧 **Scheduled Maintenance**: Server room maintenance on Friday, 20:00-22:00
-- 📅 **Upcoming Workshop**: "Docker & Kubernetes" - Register [here](workshop-registration)
+## 📢 Tähtsad Teated
+- 🆕 **Uus laborivarustus saadaval**: Rain jagab asju :)
+- 🔧 **Planeeritud Hooldus**: Serveriruumi hooldustööd toimuvad reedel, 20.00-22.00
+- 📅 **Tulemas töötuba**: "Docker & Kubernetes" - Registreeru [siin](workshop-registration)
 
-## 🎯 Quick Start Guides
-- **[New Student IT Setup](new-student-setup)** - Essential first steps
-- **[Development Environment](dev-environment)** - Set up your workspace
-- **[Lab Rules & Safety](lab-safety)** - Must-read before lab work
+## 🎯 Alustamiseks juhendid
+- **[Uue õpilase IT-seadistused](new-student-setup)** - Essential first steps
+- **[Arendus Keskkond](dev-environment)** - Töökoha seadistamine
+- **[Labori Reegilid ja Ohutus](lab-safety)** - Kohustuslik! Loe enne labori alustamist.
 
-## 💻 Core Resources
+## 💻 Põhiressursid
 
-### Development
-- [Git & Version Control](git-guide)
-- [Coding Standards](coding-standards)
-- [Project Templates](project-templates)
+### Arendus
+- [Git ja Versiooni Kontroll](git-guide)
+- [Koodistandardid](coding-standards)
+- [Projektimallid](project-templates)
 - [CI/CD Pipeline](cicd-guide)
 
-### Infrastructure
-- [Network Documentation](network-docs)
-- [Server Access](server-access)
-- [Security Protocols](security-guide)
-- [Backup Procedures](backup-guide)
+### Infrastruktuur
+- [Võrgu dokumentatsioon](network-docs)
+- [Serveri Ligipääs](server-access)
+- [Turvaprotokollid](security-guide)
+- [Varundamise Protseduurid](backup-guide)
 
-### Labs & Equipment
-- [Hardware Lab](hardware-lab)
-- [Virtual Machines](vm-guide)
-- [Testing Tools](testing-tools)
-- [Equipment Booking](equipment-booking)
+### Laborid ja Varustus
+- [Riistvaralabor](hardware-lab)
+- [Virtuaal Masinad](vm-guide)
+- [Testimistööriistad](testing-tools)
+- [Varustuse Broneerimine](equipment-booking)
 
-## 📚 Knowledge Base
+## 📚 Teadmusbaas
 
-### Popular Articles
-1. [Setting Up Local Development Environment](local-dev-setup)
-2. [Troubleshooting Network Issues](network-troubleshooting)
-3. [Database Backup and Recovery](database-backup)
-4. [Security Best Practices](security-best-practices)
+### Populaarsed Artiklid
+1. [Kohaliku Arenduskeskkonna Seadistamine](local-dev-setup)
+2. [Võrguühenduse Probleemide Lahendamine](network-troubleshooting)
+3. [Andmebaasi Varundamine ja Taastamine](database-backup)
+4. [Parimad turvatavad](security-best-practices)
 
-### Latest Guides
-- [SSL Certificate Management](ssl-guide)
-- [Load Balancer Configuration](loadbalancer-config)
+### Uusimad Juhendid
+- [SSL Sertifikaatide Haldamine](ssl-guide)
+- [Koormusjaoturi seadistamine](loadbalancer-config)
 
-## 🛠️ Tools & Services
-- **[Virtual Lab Portal](vlab-portal)** - Access virtual machines
-- **[GitLab](gitlab)** - Code repositories
-- **[Jira](jira)** - Project tracking
-- **[Monitoring Dashboard](monitoring)** - System status
-- **[Documentation](docs)** - Technical documentation
+## 🛠️ Tööriistad ja Teenused
+- **[Virtuaallabori Portaal](vlab-portal)** - Ligipääs virtuaalmasinatele
+- **[GitLab](gitlab)** - Koodirepositooriumid
+- **[Jira](jira)** - Projektide jälgimine
+- **[Jälgimispaneel](monitoring)** - Süsteemi staatus
+- **[Dokumentatsioon](docs)** - Tehniline dokumentatsioon
 
-## 👥 Community
-- **[Discussion Forum](forum)** - Technical discussions
-- **[Project Showcase](projects)** - Student projects
-- **[Study Groups](study-groups)** - Find study partners
-- **[Events Calendar](events)** - Workshops & meetups
+## 👥 Kommunikatsiooni Allikad
+- **[Arutelufoorum](forum)** - Tehnilised arutelud
+- **[Projekti näitus](projects)** - Õpilaste projektid
+- **[Õpperühmad](study-groups)** - Leia õpimiskaaslaseid
+- **[Sündmuste Kalender](events)** - Töötoad ja kokku saamised
 
-## 🎓 Learning Path
-- **[Certification Tracks](cert-tracks)** - Professional certifications
-- **[Workshop Schedule](workshops)** - Upcoming training
-- **[Resource Library](resources)** - Learning materials
-- **[Practice Labs](practice-labs)** - Hands-on exercises
+## 🎓 Õppiteekond
+- **[Sertifitseerimisrajad](cert-tracks)** - Kutsetunnistused
+- **[Töötubade Ajakava](workshops)** - Tulevased koolitused
+- **[Materjalikogu](resources)** - Õppematerjalid
+- **[Füüsilised Laborid](practice-labs)** - Praktilised ülessanded
 
-## 🆘 Support
-- **Helpdesk Hours:** Mon-Fri 8:00-18:00
-- **Emergency Support:** 24/7 for critical issues
-- **Location:** Dungeon
-- **Email:** helpdesk@hkhk.edu.ee
-- **Phone:** +372 XXX XXXX
+## 🆘 Tugi
+- **Kasutajatoe tööaeg:** E-R 8.00-18.00
+- **Hädaollukorral tugi:** 24/7 for critical issues
+- **Asukoht:** Dungeon
+- **E-post:** helpdesk@hkhk.edu.ee
+- **Telefon:** +372 XXX XXXX
 
 ### Common Support Links
-- [Password Reset](password-reset)
-- [Access Request](access-request)
-- [Report Issue](report-issue)
-- [FAQ](faq)
+- [Parooli lähtestamine](password-reset)
+- [Ligipääsu taotlus](access-request)
+- [Probleemist teavitamine](report-issue)
+- [KKK](faq)
 
 ---
 
-*Last updated: [Date]*
-*Updated by: IT Documentation Team*
+*Viimati muudetud: [Date]*
+* Muutjad: IT Dokumentatsiooni Tiim*
 
-[Edit this page](edit) | [Page History](history) | [Documentation Guidelines](guidelines)
+[Muuda lehte](edit) | [Lehe ajalugu](history) | [Dokumenteerimis juhised](guidelines)
