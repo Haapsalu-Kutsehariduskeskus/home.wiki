@@ -20,43 +20,43 @@
 
 ## 🎯 Alustamiseks juhendid
 - **[Uue õpilase IT-seadistused](new-student-setup)** - Essential first steps
-- **[Arendus Keskkond](dev-environment)** - Töökoha seadistamine
-- **[Labori Reegilid ja Ohutus](lab-safety)** - Kohustuslik! Loe enne labori alustamist.
+- **[Arendus keskkond](dev-environment)** - Töökoha seadistamine
+- **[Labori reegilid ja ohutus](lab-safety)** - Kohustuslik! Loe enne labori alustamist.
 
 ## 💻 Põhiressursid
 
 ### Arendus
-- [Git ja Versiooni Kontroll](git-guide)
+- [Git ja versioonihaldus](git-guide)
 - [Koodistandardid](coding-standards)
 - [Projektimallid](project-templates)
 - [CI/CD Pipeline](cicd-guide)
 
 ### Infrastruktuur
 - [Võrgu dokumentatsioon](network-docs)
-- [Serveri Ligipääs](server-access)
+- [Serveri ligipääs](server-access)
 - [Turvaprotokollid](security-guide)
-- [Varundamise Protseduurid](backup-guide)
+- [Varundamise protseduurid](backup-guide)
 
 ### Laborid ja Varustus
 - [Riistvaralabor](hardware-lab)
-- [Virtuaal Masinad](vm-guide)
-- [Testimistööriistad](testing-tools)
-- [Varustuse Broneerimine](equipment-booking)
+- [Virtuaalmasinad](vm-guide)
+- [Testimisvahendid](testing-tools)
+- [Varustuse broneerimine](equipment-booking)
 
 ## 📚 Teadmusbaas
 
 ### Populaarsed Artiklid
-1. [Kohaliku Arenduskeskkonna Seadistamine](local-dev-setup)
-2. [Võrguühenduse Probleemide Lahendamine](network-troubleshooting)
-3. [Andmebaasi Varundamine ja Taastamine](database-backup)
-4. [Parimad turvatavad](security-best-practices)
+1. [Kohaliku arenduskeskkonna seadistamine](local-dev-setup)
+2. [Võrguühenduse probleemide lahendamine](network-troubleshooting)
+3. [Andmebaasi varundamine ja taastamine](database-backup)
+4. [Parimad turbetavad](security-best-practices)
 
 ### Uusimad Juhendid
-- [SSL Sertifikaatide Haldamine](ssl-guide)
+- [SSL sertifikaatide haldamine](ssl-guide)
 - [Koormusjaoturi seadistamine](loadbalancer-config)
 
 ## 🛠️ Tööriistad ja Teenused
-- **[Virtuaallabori Portaal](vlab-portal)** - Ligipääs virtuaalmasinatele
+- **[Virtuaallabori portaal](vlab-portal)** - Ligipääs virtuaalmasinatele
 - **[GitLab](gitlab)** - Koodirepositooriumid
 - **[Jira](jira)** - Projektide jälgimine
 - **[Jälgimispaneel](monitoring)** - Süsteemi staatus
@@ -66,13 +66,13 @@
 - **[Arutelufoorum](forum)** - Tehnilised arutelud
 - **[Projekti näitus](projects)** - Õpilaste projektid
 - **[Õpperühmad](study-groups)** - Leia õpimiskaaslaseid
-- **[Sündmuste Kalender](events)** - Töötoad ja kokku saamised
+- **[Sündmuste kalender](events)** - Töötoad ja kokku saamised
 
 ## 🎓 Õppiteekond
 - **[Sertifitseerimisrajad](cert-tracks)** - Kutsetunnistused
-- **[Töötubade Ajakava](workshops)** - Tulevased koolitused
+- **[Töötubade ajakava](workshops)** - Tulevased koolitused
 - **[Materjalikogu](resources)** - Õppematerjalid
-- **[Füüsilised Laborid](practice-labs)** - Praktilised ülessanded
+- **[Füüsilised laborid](practice-labs)** - Praktilised ülessanded
 
 ## 🆘 Tugi
 - **Kasutajatoe tööaeg:** E-R 8.00-18.00
