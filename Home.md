@@ -8,7 +8,7 @@
 </div>
 
 ## 🚨 Kiirlingid
-| Hädaolukorral | Tööriistad | Klienditugi |
+| Hädaolukorral | Tööriistad | Tugi |
 |-----------|-------|----------|
 | [Teata juhtumist](incident-report) | [Broneeri varustust](equipment-booking) | [Ava päring](helpdesk-ticket) |
 | [Süsteemi staatus](system-status) | [Labori ligipääs](virtual-lab) | [Realajas vestlus](support-chat) |
@@ -16,7 +16,7 @@
 ## 📢 Tähtsad Teated
 - 🆕 **Uus laborivarustus saadaval**: Rain jagab asju :)
 - 🔧 **Planeeritud Hooldus**: Serveriruumi hooldustööd toimuvad reedel, 20.00-22.00
-- 📅 **Tulemas töötuba**: "Docker & Kubernetes" - Registreeru [siin](workshop-registration)
+- 📅 **Tulemas töötuba**: "Docker & Kubernetes" - Registreeru [siit](workshop-registration)
 
 ## 🎯 Alustamiseks juhendid
 - **[Uue õpilase IT-seadistused](new-student-setup)** - Essential first steps
@@ -76,7 +76,7 @@
 
 ## 🆘 Tugi
 - **Kasutajatoe tööaeg:** E-R 8.00-18.00
-- **Hädaollukorral tugi:** 24/7 for critical issues
+- **Hädaollukorral tugi:** 24/7 tähtsate juhtumite korral
 - **Asukoht:** Dungeon
 - **E-post:** helpdesk@hkhk.edu.ee
 - **Telefon:** +372 XXX XXXX
