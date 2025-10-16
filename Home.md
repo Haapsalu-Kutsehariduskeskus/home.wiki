@@ -19,7 +19,7 @@
 - 📅 **Tulemas töötuba**: "Docker & Kubernetes" - Registreeru [siit](workshop-registration)
 
 ## 🎯 Alustamiseks juhendid
-- **[Uue õpilase IT-seadistused](new-student-setup)** - Essential first steps
+- **[Uue õpilase IT-seadistused](new-student-setup)** - Tähtsad esimesed sammud
 - **[Arendus keskkond](dev-environment)** - Töökoha seadistamine
 - **[Labori reegilid ja ohutus](lab-safety)** - Kohustuslik! Loe enne labori alustamist.
 
@@ -51,7 +51,7 @@
 3. [Andmebaasi varundamine ja taastamine](database-backup)
 4. [Parimad turbetavad](security-best-practices)
 
-### Uusimad Juhendid
+### Hiljutisemad Juhendid
 - [SSL sertifikaatide haldamine](ssl-guide)
 - [Koormusjaoturi seadistamine](loadbalancer-config)
 
